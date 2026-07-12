@@ -1,0 +1,16 @@
+{
+  "name": "hookreplay",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Replay signed webhook payloads from a JSONL log against a local endpoint.",
+  "author": "isidame",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "replay": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
